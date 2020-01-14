@@ -34,8 +34,8 @@ Do all the non-unique work flows outside of the try block.
 # Login for AGOL
 try_start
 click index_signin
-fill dlogin_username "sharing"
-fill dlogin_password "ago.test"
+fill dlogin_username "username"
+fill dlogin_password "password"
 click dlogin_signin
 try_stop
 
@@ -143,8 +143,8 @@ It's useful to write asserts as a matter of showing intent, but since this test 
 # Login for AGOL
 try_start
 click index_signin
-fill dlogin_username "sharing"
-fill dlogin_password "ago.test"
+fill dlogin_username "username"
+fill dlogin_password "password"
 click dlogin_signin
 try_stop
 
