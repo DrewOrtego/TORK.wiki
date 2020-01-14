@@ -84,7 +84,7 @@ Assuming that the amount ```sleep``` time is enough for the "WebMap" page to loa
 assert_clickable add  # check whether the add button is "clickable" for 5 seconds
 click add
 click search-for-layers
-fill add-textbox "GPT_Ash1"
+fill add-textbox "layer name"
 enter add-textbox
 assert_clickable add-plus-button-first
 click add-plus-button-first  # Assume that the first data set is correct, though it is irrelevant for this test
@@ -162,7 +162,7 @@ sleep 5
 assert_clickable add  # check whether the add button is "clickable" for 5 seconds
 click add
 click search-for-layers
-fill add-textbox "GPT_Ash1"
+fill add-textbox "layer name"
 enter add-textbox
 assert_clickable add-plus-button-first
 click add-plus-button-first  # Assume that the first data set is correct, though it is irrelevant for this test
